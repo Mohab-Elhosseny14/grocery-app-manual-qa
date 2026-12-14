@@ -1,0 +1,161 @@
+TC ID,Test Scenario,Title,Preconditions,Steps,Test Data,Expected result,Connection,Platform
+MO-01,Cart minimum with MBV,Verify the user cannot continue when the cart value is less than the MBV,"1- MBV is ON, minimum value = 200 EGP
+2- The cart value is 199 EGP","1- Open the Cart page
+2- Tap on the Proceed button",Cart value: 199 EGP,"1- A message is displayed to increase the quantity or add another product
+2- The user stays on the Cart page",Wifi,Android
+MO-02,,Verify the user can continue when the cart value is equal to the MBV,"1- MBV is ON, minimum value = 200 EGP
+2- The cart value is 200 EGP","1- Open the Cart page
+2- Tap on the Proceed button",Cart value: 200 EGP,The Checkout page is displayed,Wifi,Android
+MO-03,,Verify the user can continue when the cart value is more than the MBV,"1- MBV is ON, minimum value = 200 EGP
+2- The cart value is 201 EGP","1- Open the Cart page
+2- Tap on the Proceed button",Cart value: 201 EGP,The Checkout page is displayed,Wifi,Android
+MO-04,,Verify the MBQ is not checked when the MBV is ON,"1- MBV is ON, minimum value = 200 EGP
+2- MBQ is OFF
+3- The cart has 1 piece of Product A","1- Open the Cart page
+2- Tap on the Proceed button","Product A: 250 EGP, quantity 1",The Checkout page is displayed,Wifi,Android
+MO-05,,Verify the user can continue after increasing the quantity of a product,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has 1 piece of Product A
+3- Product A stock is 10 and the product capping is 5","1- Open the Cart page
+2- Tap on the Proceed button
+3- Tap on the '+' button of Product A once
+4- Tap on the Proceed button",Product A: 150 EGP,"1- After step 2, a message is displayed and the user stays on the Cart page
+2- After step 4, the Checkout page is displayed",Wifi,Android
+MO-06,,Verify the user can continue after adding another product,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has 1 piece of Product A
+3- Product B is in stock","1- Open the Cart page
+2- Tap on the Proceed button
+3- Go to the Home page
+4- Tap on the '+' button of Product B
+5- Open the Cart page
+6- Tap on the Proceed button","Product A: 150 EGP
+Product B: 60 EGP","1- After step 2, a message is displayed and the user stays on the Cart page
+2- After step 6, the Checkout page is displayed",Wifi,Android
+MO-07,Cart minimum with MBQ,Verify the user cannot continue when the cart quantity is less than the MBQ,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 4 pieces","1- Open the Cart page
+2- Tap on the Proceed button",Cart quantity: 4 pieces,"1- A message is displayed to increase the quantity or add another product
+2- The user stays on the Cart page",Wifi,Android
+MO-08,,Verify the user can continue when the cart quantity is equal to the MBQ,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 5 pieces","1- Open the Cart page
+2- Tap on the Proceed button",Cart quantity: 5 pieces,The Checkout page is displayed,Wifi,Android
+MO-09,,Verify the user can continue when the cart quantity is more than the MBQ,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 6 pieces","1- Open the Cart page
+2- Tap on the Proceed button",Cart quantity: 6 pieces,The Checkout page is displayed,Wifi,Android
+MO-10,,Verify the MBV is not checked when the MBQ is ON,"1- MBQ is ON, minimum quantity = 5 pieces
+2- MBV is OFF
+3- The cart has 5 pieces of Product A","1- Open the Cart page
+2- Tap on the Proceed button","Product A: 10 EGP, quantity 5 (total 50 EGP)",The Checkout page is displayed,Wifi,Android
+MO-11,,Verify the MBQ counts pieces of the same product,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 1 product with quantity 5","1- Open the Cart page
+2- Tap on the Proceed button",Product A: quantity 5,The Checkout page is displayed,Wifi,Android
+MO-12,,Verify the MBQ counts pieces of different products,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 5 different products, 1 piece of each","1- Open the Cart page
+2- Tap on the Proceed button","5 different products, quantity 1 each",The Checkout page is displayed,Wifi,Android
+MO-13,,Verify the user can continue after increasing the quantity of a product,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 4 pieces of Product A
+3- Product A stock is 10 and the product capping is 5","1- Open the Cart page
+2- Tap on the Proceed button
+3- Tap on the '+' button of Product A once
+4- Tap on the Proceed button",Product A: quantity 4,"1- After step 2, a message is displayed and the user stays on the Cart page
+2- After step 4, the Checkout page is displayed",Wifi,Android
+MO-14,Cart minimum with stock,Verify the user cannot add more than the stock to reach the MBV,"1- MBV is ON, minimum value = 200 EGP
+2- Product A stock is 3
+3- The cart has 3 pieces of Product A","1- Open the Cart page
+2- Tap on the '+' button of Product A","Product A: 50 EGP, stock 3","1- The quantity of Product A stays 3
+2- A message is displayed that no more quantity is available",Wifi,Android
+MO-15,,Verify the user must add another product when the stock is not enough for the MBV,"1- MBV is ON, minimum value = 200 EGP
+2- Product A stock is 3
+3- The cart has 3 pieces of Product A
+4- Product B is in stock","1- Open the Cart page
+2- Tap on the Proceed button
+3- Go to the Home page
+4- Tap on the '+' button of Product B
+5- Open the Cart page
+6- Tap on the Proceed button","Product A: 50 EGP, stock 3
+Product B: 60 EGP","1- After step 2, a message is displayed and the user stays on the Cart page
+2- After step 6, the Checkout page is displayed",Wifi,Android
+MO-16,,Verify the user must add another product when the stock is not enough for the MBQ,"1- MBQ is ON, minimum quantity = 5 pieces
+2- Product A stock is 3
+3- The cart has 3 pieces of Product A
+4- Product B is in stock","1- Open the Cart page
+2- Tap on the Proceed button
+3- Go to the Home page
+4- Tap on the '+' button of Product B 2 times
+5- Open the Cart page
+6- Tap on the Proceed button","Product A: quantity 3, stock 3
+Product B: quantity 2","1- After step 2, a message is displayed and the user stays on the Cart page
+2- After step 6, the Checkout page is displayed",Wifi,Android
+MO-17,,Verify the user can continue when the stock is equal to the MBQ,"1- MBQ is ON, minimum quantity = 5 pieces
+2- Product A stock is 5
+3- The cart does not contain Product A","1- Tap on the '+' button of Product A 5 times
+2- Open the Cart page
+3- Tap on the Proceed button",Product A: stock 5,The Checkout page is displayed,Wifi,Android
+MO-18,Cart minimum with product capping,Verify the user cannot reach the MBQ with one product when the product capping is lower,"1- MBQ is ON, minimum quantity = 8 pieces
+2- Product capping = 5
+3- Product A stock is 20
+4- The cart has 5 pieces of Product A","1- Open the Cart page
+2- Tap on the '+' button of Product A
+3- Tap on the Proceed button",Product A: quantity 5,"1- After step 2, the quantity of Product A stays 5
+2- After step 3, a message is displayed to add another product
+3- The user stays on the Cart page",Wifi,Android
+MO-19,,Verify the user can reach the MBQ by adding another product,"1- MBQ is ON, minimum quantity = 8 pieces
+2- Product capping = 5
+3- The cart has 5 pieces of Product A
+4- Product B is in stock","1- Open the Cart page
+2- Tap on the Proceed button
+3- Go to the Home page
+4- Tap on the '+' button of Product B 3 times
+5- Open the Cart page
+6- Tap on the Proceed button","Product A: quantity 5
+Product B: quantity 3","1- After step 2, a message is displayed and the user stays on the Cart page
+2- After step 6, the Checkout page is displayed",Wifi,Android
+MO-20,,Verify the user cannot reach the MBV with one product when the product capping is lower,"1- MBV is ON, minimum value = 600 EGP
+2- Product capping = 5
+3- Product A stock is 20
+4- The cart has 5 pieces of Product A","1- Open the Cart page
+2- Tap on the '+' button of Product A
+3- Tap on the Proceed button","Product A: 100 EGP, quantity 5 (total 500 EGP)","1- After step 2, the quantity of Product A stays 5
+2- After step 3, a message is displayed to add another product
+3- The user stays on the Cart page",Wifi,Android
+MO-21,Cart minimum changes during the session,Verify the user can pay when the admin switches from MBV to MBQ and the cart meets the new minimum,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has 5 pieces, total 500 EGP
+3- The user is on the Checkout page","1- Admin switches the MBV to MBQ, minimum quantity = 5 pieces
+2- Tap on the Confirm payment button","Cart: 5 pieces, 500 EGP",The payment is confirmed,Wifi,Android
+MO-22,,Verify the user cannot pay when the admin switches from MBV to MBQ and the cart does not meet the new minimum,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has 3 pieces, total 500 EGP
+3- The user is on the Checkout page","1- Admin switches the MBV to MBQ, minimum quantity = 5 pieces
+2- Tap on the Confirm payment button","Cart: 3 pieces, 500 EGP","1- A message is displayed to increase the quantity or add another product
+2- The Cart page is displayed",Wifi,Android
+MO-23,,Verify the user cannot pay when the admin switches from MBQ to MBV and the cart does not meet the new minimum,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 5 pieces, total 100 EGP
+3- The user is on the Checkout page","1- Admin switches the MBQ to MBV, minimum value = 200 EGP
+2- Tap on the Confirm payment button","Cart: 5 pieces, 100 EGP","1- A message is displayed to increase the quantity or add another product
+2- The Cart page is displayed",Wifi,Android
+MO-24,,Verify the user cannot continue when the admin raises the MBV on the Cart page,"1- MBV is ON, minimum value = 200 EGP
+2- The cart value is 250 EGP
+3- The user is on the Cart page","1- Admin changes the minimum value to 300 EGP
+2- Tap on the Proceed button",Cart value: 250 EGP,"1- A message is displayed to increase the quantity or add another product
+2- The user stays on the Cart page",Wifi,Android
+MO-25,,Verify the user cannot continue when an offer lowers the cart value below the MBV,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has 1 piece of Product A
+3- The user is on the Cart page","1- An offer starts on Product A and its price changes to 150 EGP
+2- Tap on the Proceed button","Product A: 250 EGP before the offer, 150 EGP after the offer","1- A message is displayed to increase the quantity or add another product
+2- The user stays on the Cart page",Wifi,Android
+MO-26,,Verify the user cannot pay when an offer lowers the cart value on the Checkout page,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has 1 piece of Product A
+3- The user is on the Checkout page","1- An offer starts on Product A and its price changes to 150 EGP
+2- Tap on the Confirm payment button","Product A: 250 EGP before the offer, 150 EGP after the offer","1- A message is displayed to increase the quantity or add another product
+2- The Cart page is displayed",Wifi,Android
+MO-27,,Verify the user cannot continue when a product becomes out of stock and the cart falls below the MBQ,"1- MBQ is ON, minimum quantity = 5 pieces
+2- The cart has 3 pieces of Product A and 2 pieces of Product B
+3- The user is on the Cart page","1- Admin sets the stock of Product A to 0
+2- Tap on the Proceed button","Product A: quantity 3
+Product B: quantity 2","1- A ""has been adjusted"" popup is displayed
+2- Product A is removed from the cart
+3- A message is displayed to add more pieces",Wifi,Android
+MO-28,,Verify the user cannot go to the Checkout page after removing a product below the minimum,"1- MBV is ON, minimum value = 200 EGP
+2- The cart has Product A and Product B
+3- The user is on the Checkout page","1- Go back to the Cart page
+2- Remove Product B from the cart
+3- Tap on the Proceed button","Product A: 100 EGP
+Product B: 150 EGP","1- A message is displayed to increase the quantity or add another product
+2- The user stays on the Cart page",Wifi,Android

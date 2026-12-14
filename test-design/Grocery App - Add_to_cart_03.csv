@@ -1,0 +1,151 @@
+TC ID,Test Scenario,Title ,preconditions,Steps,Test Data,Expected result,Connection,platform
+CT-01,Add products to cart,Verify adding a product from the Home page,"1- The product is in the Home page
+2- The product is available in the selected store",Tap on '+' button,N/A,The product is displayed in the cart,Wifi,Android
+CT-02,,Verify adding a product from the Search Results page,"1- The search field is displayed
+2- The product is available in the selected store","1- Tap on search field
+2- Enter an available product
+3- Tap on Search
+4- Tap on '+' button",لبن المراعي,The product is displayed in the cart,Wifi,Android
+CT-03,,Verify adding a product from the Auto Suggestion,"1- The search field is displayed
+2- The product is available in the selected store","1- Tap on search field
+2- Enter the first letters of a product
+3- Tap on '+' button",لبن,The product is displayed in the cart,Wifi,Android
+CT-04,,Verify adding a product from the Category page,"1- The product is in the Category page
+2- The product is available in the selected store","1- Open the Category page
+2- Tap on '+' button",N/A,The product is displayed in the cart,Wifi,Android
+CT-05,,Verify adding a product from the WishList page,"1- The product is in the WishList page
+2- The product is available in the selected store","1- Open the WishList page
+2- Tap on '+' button",N/A,The product is displayed in the cart,Wifi,Android
+CT-06,,Verify adding a product from the Fav page,"1- The product is in the Fav page
+2- The product is available in the selected store","1- Open the Fav page
+2- Tap on '+' button",N/A,The product is displayed in the cart,Wifi,Android
+CT-07,,Verify adding multiple products from the Home page,"1- Products are in the Home page
+2- Products are available in the selected store","1- Tap on '+' button of the first product
+2- Tap on '+' button of the second product","Product A (لبن)
+Product B (زبادي)",Each product is displayed as a separate item in the cart,Wifi,Android
+CT-08,,Verify quantity increases by 1 with each tap on the '+' button from the Home page,"1- The product is in the Home page
+2- The product is available in the selected store
+3- The cart does not contain the product
+4- Capping = 5",1- Tap on the '+' button of the product 3 times,N/A,The quantity of the product is 3,Wifi,Android
+CT-09,,Verify quantity increases when adding the same product from different pages,"1- Stock = 10
+2- Capping = 10
+3- Product is displayed on Home and Fav pages
+4- The cart does not contain the product","1- Tap on the '+' button 2 times from the Home page
+2- Tap on the '+' button 2 times from the Fav page
+",N/A,The quantity of product is 4,Wifi,Android
+CT-10,,Verify free items are counted as one product (same product),"The product has a ""buy X get Y free"" offer, and the free items are the same product",Tap on the '+' button of the offer product,زبادي (6+2),"The cart counter increases by 1, not by 8",Wifi,Android
+CT-11,,Verify free items are counted as one product (different product),"The product has a ""buy X get Y free"" offer, and the free item is a different product",Tap on the '+' button of the offer product,زبادي (6 + لبن 2 لتر),"The cart counter increases by 1, not by 8",Wifi,Android
+CT-12,,Verify products with the same name but different type are separate items,"1- The products are available in the selected store
+2- The cart does not contain the products","1- Tap on the '+' button of the first product 2 times
+2- Tap on the '+' button of the second product 2 times",بيبسي عادي، بيبسي دايت,"1- The cart contains two separate items
+2- The quantity of each item is 2",Wifi,Android
+CT-13,,Verify products with the same name but different size are separate items,"1- The products are available in the selected store
+2- The cart does not contain the products","1- Tap on the '+' button of the first product 2 times
+2- Tap on the '+' button of the second product 2 times",مياه نستله (600 مل)، مياه نستله (1.5 لتر),"1- The cart contains two separate items
+2- The quantity of each item is 2",Wifi,Android
+CT-14,,Verify products with the same name but different brand are separate items,"1- The products are available in the selected store
+2- The cart does not contain the products","1- Tap on the '+' button of the first product 2 times
+2- Tap on the '+' button of the second product 2 times",مياه نستله (1.5 لتر)، مياه بركة (1.5 لتر),"1- The cart contains two separate items
+2- The quantity of each item is 2",Wifi,Android
+CT-15,,Verify products with the same name but different flavor are separate items,"1- The products are available in the selected store
+2- The cart does not contain the products","1- Tap on the '+' button of the first product 2 times
+2- Tap on the '+' button of the second product 2 times",شيبسي بالجبنة، شيبسي بالكباب,"1- The cart contains two separate items
+2- The quantity of each item is 2",Wifi,Android
+,,,,,,,,
+CT-16,Add products to cart within stock limit,Verify adding product within available stock limit,"1- Available stock = 5
+2- Capping = 10
+3- The cart does not contain the product",1- Tap on '+' button 3 times,N/A,"1- Product is added
+2- Cart quantity shows 3
+3- '+' button remains enabled",Wifi,Android
+CT-17,,Verify the user cannot add a product that is out of stock,"1- The product is out of stock in the selected store
+2- Capping = 5",Tap on '+' button,N/A,"1- The product is not added to the cart
+2-  The '+' button is disabled",Wifi,Android
+CT-18,,Verify the user cannot add more than the available stock,"1- Available stock = 1 in the selected store
+2- Capping = 5
+3- The cart does not contain the product",Tap on '+' button 2 times,N/A,"1- The quantity is 1
+2- The '+' button is disabled
+3- A ""stock finished"" message is displayed",Wifi,Android
+CT-19,, Verify user cannot exceed stock limit when it is less than capping,"1- Stock = 2 
+2- Capping = 5
+3- The cart does not contain the product",Tap on '+' button 3 times,N/A,"1- The quantity is 2
+2- The '+' button is disabled
+3- A ""stock finished"" message is displayed",Wifi,Android
+CT-20,,Verify user cannot exceed total stock limit when product is already in cart,"1- Available stock = 5 in the selected store
+2- Capping = 10
+3- The cart contains 3 units of the product",Tap on '+' button 3 times,N/A,"1- Total quantity becomes 5
+2- The '+' button is disabled
+3- A ""stock finished"" message is displayed",Wifi,Android
+,,,,,,,,
+CT-21,Add products to cart with capping,Verify user can add product under capping limit,"1- Available stock = 20
+2- Capping = 5
+3- The cart does not contain the product",Tap on '+' button 3 times,N/A,The quantity is 3,Wifi,Android
+CT-22,,Verify user can add product exactly at capping limit,"1- Available stock = 20
+2- Capping = 5
+3- The cart does not contain the product",Tap on '+' button 5 times,N/A,"1- The quantity is 5
+2- The'+' button is disabled",Wifi,Android
+CT-23,,Verify user cannot add product exceeding capping limit,"1- Available stock = 20
+2- Capping = 5
+3- The cart does not contain the product","Tap the '+' button until it becomes disabled at quantity 5, then attempt one more tap",N/A,"1- The quantity is 5
+2- '+' button becomes disabled after 5 taps",Wifi,Android
+CT-24,,Verify quantity does not exceed the capping limit when adding from different pages,"1- Available stock = 20
+2- Capping = 5
+3- The cart does not contain the product","1- Tap on '+' button 3 times from the Home page for a specific product
+2- Navigate to the Fav page
+3- Tap on '+' button 3 times for the same product",N/A,"1- The first 3 units are added from the Home page
+2- When tapping from the Fav page, the system allows adding only 2 more units
+3- The total cart quantity becomes 5
+4- The '+' button becomes disabled",Wifi,Android
+CT-25,,"Verify that capping is applied per product, not per category","1- Capping = 5
+2- Two products from different brands in the same category are in stock
+3- The cart does not contain either product","1- Tap on the '+' of the first product 5 times
+2- Tap on the '+' of the second product 5 times","Product A: Nestle Water
+Product B: Baraka Water",The quantity of each product is 5,Wifi,Android
+,,,,,,,,
+CT-26,Update quantity in cart,Verify quantity decreases by 1 when tapping on '-' button ,Product is in the cart with quantity = 2,Tap on '-' button,N/A,Quantity decreases to 1,Wifi,Android
+CT-27,,Verify quantity increases by 1 when tapping on '+' button ,Product is in the cart with quantity = 1,Tap on '+' button,N/A,Quantity increases to 2,Wifi,Android
+CT-28,,Verify product is removed when tapping '-' at quantity 1,Product is in the cart with quantity = 1,Tap on '-' button,N/A,The product is removed from the cart,Wifi,Android
+CT-29,,Verify quantity field is not editable manually,Product is in the cart,Tap on the quantity field,N/A,Quantity field does not accept keyboard input,Wifi,Android
+CT-30,,"        
+Verify line total updates when quantity changes","1- Product is in the cart
+2- Product price = 20 EGP
+3- Quantity = 1","1- Tap on '+' button
+2- Tap on '-' button",N/A,"1- Total price for this product becomes 40 EGP
+2- Total price returns to 20 EGP",Wifi,Android
+CT-31,,Verify cart counter updates after modifying quantity in cart,Product is in the cart with quantity = 2,"1- Tap on '+' button
+2- Navigate to Home page",N/A,"1- Quantity becomes 3
+2- Cart counter shows 3",Wifi,Android
+CT-32,,Verify quantity cannot exceed stock/capping limits when modified in cart,"1- Capping = 5
+2- Stock = 3
+3-The cart contains 2 units of the product",Tap on '+' button 2 times,N/A,"1- Quantity stops at 3
+2- '+' button is disabled
+3- A ""stock finished"" message is displayed",Wifi,Android
+CT-33,,Verify behavior when price changes while product is in cart,"1- Product is in the cart (price = 20)
+2- Admin changes price to 30","1- Open the Cart page
+2- Check the price",N/A,Price updates to 30 EGP,Wifi,Android
+,,,,,,,,
+CT-34,Cart changes during the session,Verify the cart keeps its product after logout and login, The cart contains products,"1- Tap on Logout
+2- Log in with the same account
+3- Open the cart page","Valid password, valid email",The cart contains the same products,Wifi,Android
+CT-35,,Verify the cart is adjusted when one of the products in the cart becomes out of stock,"1- The cart contains two products
+2- The stock of the first product became 0 after it was added to the cart
+3- The second product is available","1- Open the Cart page
+2- Tap on the ""Checkout"" button",N/A,"1- A “cart has been adjusted” message is displayed
+2- The first product is removed from the cart
+3- The Checkout page is displayed",Wifi,Android
+CT-36,,Verify the user is redirected to the Home page when the only product in the cart becomes out of stock,"1- The cart contains only one product
+2- The product’s stock became 0 after it was added to the cart","1- Open the Cart page
+2- Tap on the ""Checkout"" button",لبن المراعي,"1- The product is removed from the cart
+2- The Home page is displayed",Wifi,Android
+CT-37,,Verify cart is cleared when user changes store location,Cart contains products,"1- Change the store location from the app
+2- Open the Cart page",N/A,The cart is cleared,Wifi,Android
+CT-38,,Verify cart quantity is adjusted at checkout if another user purchases part of the stock,"1- User has 5 units of Product X in the cart
+2- Total available stock for Product X is 5
+3- Another user purchases 2 units of Product X (Stock becomes 3)","1- Open the Cart page
+2- Tap on the ""Checkout"" button",Product X,"1- A ""cart has been adjusted"" message is displayed
+2- The product quantity in the cart is automatically updated to 3
+3- The user is allowed to proceed to checkout with the updated quantity",Wifi,Android
+CT-39,,Verify checkout is allowed when stock is restocked while product is in cart,"1- User has 5 units in cart
+2- Stock was 5, another user bought 2 (Stock = 3)
+3- Admin restocks the product (Stock becomes 10)"," 1- Open Cart page
+2- Tap on ""Checkout""",N/A,"1- Checkout proceeds successfully
+2- The cart quantity remains 5",Wifi,Android

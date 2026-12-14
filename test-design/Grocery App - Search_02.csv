@@ -1,0 +1,83 @@
+TC ID,Test Scenario,Title ,preconditions,Steps,Test Data,Expected result,Connection,platform
+SR-01,Search by product name in non-browsing mode,verify search by a valid product name,"search field is displayed in home page
+","1- Tap on search field
+2- write a valid product name 
+3- Tap on search results",rice,"products are displayed with name, price and image",Wifi/Data,Android
+SR-02,,Verify search is not case-sensitive,"search field is displayed in home page
+","1- Tap on search field
+2- Enter uppercase of a product name",RICE,"same results as searching ""rice"" are displayed",Wifi/Data,Android
+SR-03,,Verify search by the beginning of a product name,"search field is displayed in home page
+","1- Tap on search field
+2- Enter the first letters of a product name
+3- Tap on search results",ri,"products are displayed with the correct name ''rice""",Wifi/Data,Android
+SR-04,,Verify search by the middle of a product name,"search field is displayed in home page
+","1- Tap on search field
+2- Enter the middle letters of a product name
+3- Tap on search results",ic,"products are displayed with the correct name ''rice""",Wifi/Data,Android
+SR-05,,Verify search by the end of a product name,"search field is displayed in home page
+","1- Tap on search field
+2- Enter the end letters of a product name
+3- Tap on search results",ce,"products are displayed with the correct name ''rice""",Wifi/Data,Android
+SR-06,Search by product data,Verify search by price,"search field is displayed in home page
+","1- Tap on search field
+2- enter price number
+3- tap on search results",20,"message is displayed ""We couldn't find that""",Wifi/Data,Android
+SR-07,,Verify search by a word from the product description,"search field is displayed in home page
+","1- Tap on search field
+2- Enter a description word of a product  
+3- tap on search results",calories,Products related to the word are displayed,Wifi/Data,Android
+SR-08,,Verify search by category,"search field is displayed in home page
+","1- Tap on search field
+2- Enter the category name
+3- tap on search results",beverages,beverages products are displayed ,Wifi/Data,Android
+SR-09,,Verify search by sub-category,"search field is displayed in home page
+","1- Tap on search field
+2- Enter the sub-category name
+3- tap on search results",cheese,cheese products are displayed ,Wifi/Data,Android
+SR-10,Search with unavailable product,Verify search by out of stock product,search field is displayed in home page,"1- Tap on search field
+2- Enter out of stock product
+3- tap on search results",onion,"message is displayed ""We couldn't find that""",Wifi/Data,Android
+SR-11,Search by order,Verify search results are sorted alphabetically,search field is displayed in home page,"1- Tap on search field
+2- Enter a product keyword
+3- tap on search results",milk,milk products are displayed in alphabetical order (A to Z),Wifi/Data,Android
+SR-12,,Verify search results are sorted by best seller,search field is displayed in home page,"1- Tap on search field
+2- Enter a best-selling product
+3- tap on search results",yogurt,best selling products are displayed first,Wifi/Data,Android
+SR-13,Search by language,Verify search by language app (Arabic),search field is displayed in home page,"1- Tap on search field
+2- Enter an arabic word
+3- Tap on search results",زبادي,yogurts products are displayed in Arabic,Wifi/Data,Android
+SR-14,,Verify search by language app (English),search field is displayed in home page,"1- Tap on search field
+2- Enter an english word
+3- Tap on search results",yogurt,yogurts products are displayed in English,Wifi/Data,Android
+SR-15,,"Verify search by mixed language (english, arabic)","a product named ""تغmesa"" exists in the selected store","1- Tap on search field
+2- Enter a word in Arabic and English
+3- Tap on search results",تغmesa,"
+  product is displayed depend on app language ""تغmesa"" ",Wifi/Data,Android
+SR-16,Search suggestions,Verify search suggestions are displayed while typing,search field is displayed in home page,"1- Tap on search field
+2- Enter the first letters of a product name",yo,suggestion list is displayed under the search field,Wifi/Data,Android
+SR-17,,Verify suggestions list displays a maximum of 10 products,search field is displayed in home page,"1- Tap on search field
+2- Enter the first letters of a product name",yo,Maximum 10 suggestions are displayed under the search field,Wifi/Data,Android
+SR-18,,Verify suggestions are displayed in arabic when typing is arabic,search field is displayed in home page,"1- Tap on search field
+2- Enter the first letters of a product name in Arabic",جب,suggestions are displayed in arabic,Wifi/Data,Android
+SR-19,,Verify suggestions are displayed in english when typing is english,search field is displayed in home page,"1- Tap on search field
+2- Enter the first letters of a product name in English",che,suggestions are displayed in english,Wifi/Data,Android
+SR-20,,Verify search suggestion is clickable,search field is displayed in home page,"1- Tap on search field
+2- Enter an existing product
+3- Tap on suggestion product",milk,search results page displays milk products,Wifi/Data,Android
+SR-21,Search with empty field,Verify search with an empty search field,search field is displayed in home page,"1- Tap on search field 
+2-  Tap on Search",<empty>,The screen stays unchanged,Wifi/Data,Android
+SR-22,,Verify search with spaces only,search field is displayed in home page,"1- Tap on search field 
+2- Enter only spaces
+3- Tap on Search","  "" """,The screen stays unchanged,Wifi/Data,Android
+SR-23,Search history,Verify search history is displayed,"1- search field is displayed in home page
+2- user searched for a product",1- Tap on search field,N/A,history products are displayed,Wifi/Data,Android
+SR-24,,Verify search history list displays a maximum of 5 products,"1- search field is displayed in home page
+2- user searched for exactly 5 different products",1- Tap on search field,N/A,"5 history products are displayed, newest first",Wifi/Data,Android
+SR-25,,Verify the oldest search history is deleted when adding a 6th product,"1- search field is displayed in home page
+2- user searched for exactly 5 different products (A to E)","1- Search for a 6th product
+2- Tap on search field to view history",milk,"1- milk is displayed first
+2- The oldest product (A) is removed
+3- 5 products are displayed",Wifi/Data,Android
+SR-26,,Verify user can delete a product in the search history,"1- search field is displayed in home page
+2- user searched for at least 2 different products","1-Tap on search field
+2- Tap on 'x' button",N/A,The selected product is removed and the other history products remain displayed,Wifi/Data,Android

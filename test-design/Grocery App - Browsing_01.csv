@@ -1,0 +1,21 @@
+TC ID,Test Scenario,Title ,preconditions,Steps,Test Data,Expected result,Connection,platform
+BR-01,Browse products in browsing mode,Browse products from Home page,Home page is displayed in browsing mode,1-Scroll through the products list,N/A,"at least one product is displayed with a visible name, price, and image",Wifi/Data,Android
+BR-02,,Browse products from Detailed product page,Home page is displayed in browsing mode,"1- Tap on a product from home page
+2- Scroll through a detailed product",N/A,detailed product is displayed,Wifi/Data,Android
+BR-03,,Browse products from Category page,Home page is displayed in browsing mode,"1- Tap on a category page 
+2- Scroll through the products list",N/A,category products are displayed ,Wifi/Data,Android
+BR-04,,Browse products from Sub-Category page,Home page is displayed in browsing mode,"1- Tap on a sub-category page 
+2- Scroll through the products list",N/A,sub-category products are displayed ,Wifi/Data,Android
+BR-05,Search for products in browsing mode,Verify that search field is clickable,Search field is displayed in browsing mode,1- Tap on search field,N/A,Keyboard is displayed and the user can type,Wifi/Data,Android
+BR-06,,Search for an existing product,Search field is displayed in browsing mode,"1- Tap on search field
+2- search for an available product",cheese,a product that the user searched for is displayed,Wifi/Data,Android
+BR-07,,Search for a non-existing product,Search field is displayed in browsing mode,"1- Tap on search field
+2- search for a non available product",red bull,The product the user searched for is not displayed,Wifi/Data,Android
+BR-08,Add products to cart in browsing mode,Add a product from home page,products are displayed on the home page,1-Tap on add to cart button of a product,N/A,notification ''you must login first'' displayed,Wifi/Data,Android
+BR-09,,Add a product from a detailed product page,a product is displayed on the detailed product page,1- Tap on add to cart button,N/A,notification ''you must login first'' displayed,Wifi/Data,Android
+BR-10,,Add a product from the search field,search field is displayed in browsing mode,"1- Tap on search field
+2- Search for an available product
+3- Tap on Add to cart button of the product",cheese,notification ''you must login first'' displayed,Wifi/Data,Android
+BR-11,Page Navigation,Navigate from Home page to Cart page,Home page is displayed in browsing mode,1- Tap the Cart icon on the Home page,N/A,The Cart page opens,Wifi/Data,Android
+BR-12,,Navigate from Home page to Product Details page,Home page is displayed in browsing mode,1-Tap on a product on the home page,N/A,Detailed product page is displayed,Wifi/Data,Android
+BR-13,,Navigate from Profile page to Login page,Profile page is displayed in browsing mode,1-Tap on login button,N/A,The Login page opens,Wifi/Data,Android
