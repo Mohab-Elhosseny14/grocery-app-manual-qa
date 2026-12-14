@@ -1,7 +1,7 @@
 # Rabbit — Manual QA Test Design
 
-A Course Project — Manual QA Test Design for **Rabbit**, an Android grocery shopping application.  
-This project focuses on translating product requirements and business rules into structured test scenarios and test cases.
+A manual QA test-design portfolio for Rabbit, an Android grocery shopping application.  
+This project was completed as part of a QA training course.
 
 | Item | Details |
 |---|---|
