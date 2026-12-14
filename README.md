@@ -5,7 +5,7 @@ This project focuses on translating product requirements and business rules into
 
 | Item | Details |
 |---|---|
-| **Project Type** | Manual QA Test Design Portfolio |
+| **Project Type** | Course Project — Manual QA Test Design |
 | **Application** | Rabbit — Android Grocery Shopping App |
 | **Document Type** | Test Scenarios & Test Cases |
 | **Execution Status** | Design Only (Not Executed) |
